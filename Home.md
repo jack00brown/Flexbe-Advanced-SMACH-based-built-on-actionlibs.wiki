@@ -41,8 +41,7 @@ You should download FlexBE:
  
  Now build your workspace and source its setup.bash.
  Create your project in specifical folds: 
-                               rosrun flexbe_widget create_repo [your_project_name]  
-                               attention: name of project have a specific format as initialize_robot_state.p
+                               rosrun flexbe_widget create_repo [your_project_name]                              
 
  #### ---------third-----
 
@@ -63,6 +62,20 @@ You can run flexbe,and set configuration(include mainly source path).After that 
 
 All of procedure is supported by python.More details of operation can be finded in website:http://philserver.bplaced.net/fbe/discover.php.
 
+#### ---------sixth-----
+
+I divided pick and place project to eight parts:
+         1.initialize_robot_state;
+         2.example_state
+         3.input_object_state
+         4.transformation_state
+         5.move_to_goal_state
+         6.catch_box_state
+         7.place_box_state
+         8.example_action_state
+         9.back_to_start_state
+
+I'm sorry for only completing first part,will update later.
 
 <a name="Structure"></a>
  ### Structure
