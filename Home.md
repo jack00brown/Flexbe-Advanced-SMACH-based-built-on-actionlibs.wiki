@@ -34,8 +34,8 @@ Welcome to the Flexbe-Advanced-SMACH-based-built-on-actionlibs wiki!
  
  #### ---------first-----
 You should download FlexBE:
-                               roscd && cd ../src
-                               git clone https://github.com/team-vigir/flexbe_behavior_engine.git 	
+roscd && cd ../src
+git clone https://github.com/team-vigir/flexbe_behavior_engine.git 	
  
  #### ---------second-----
  
