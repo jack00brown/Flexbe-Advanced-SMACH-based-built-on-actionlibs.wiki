@@ -5,18 +5,12 @@ Welcome to the Flexbe-Advanced-SMACH-based-built-on-actionlibs wiki!
  
  
 -## Navigation
-+>#####Navigation
-+1. <a href="#Summary">Summary</a>
-+2. <a href="#Video">Video</a>
-+3. <a href="#Quickstart">Quickstart</a>
-+4. <a href="#Structure">Structure</a>
-+5. <a href="#FAQ">FAQ</a>
+1. <a href="#Summary">Summary</a>
+2. <a href="#Video">Video</a>
+3. <a href="#Quickstart">Quickstart</a>
+4. <a href="#Structure">Structure</a>
+5. <a href="#FAQ">FAQ</a>
  
--１、Summary
--２、Video
--３、Quickstart
--４、Structure
--５、FAQ
 <br />
  
 <a name="Summary"></a>
