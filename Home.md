@@ -1,10 +1,18 @@
 Welcome to the Flexbe-Advanced-SMACH-based-built-on-actionlibs wiki!
 
 
+
+
+
+
+
+
+
+
  # Flexbe: Advanced SMACH-based built on actionlibs
  
  
--## Navigation
+## Navigation
 1. <a href="#Summary">Summary</a>
 2. <a href="#Video">Video</a>
 3. <a href="#Quickstart">Quickstart</a>
