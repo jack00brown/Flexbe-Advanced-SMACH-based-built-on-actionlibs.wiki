@@ -64,7 +64,7 @@ All of procedure is supported by python.More details of operation can be finded 
 
 #### ---------sixth-----
 
-I divided pick and place project to eight parts:
+I divided pick and place project to eight parts in first_behaviors file:
          1.initialize_robot_state;
          2.example_state
          3.input_object_state
